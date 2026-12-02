@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "@types/node": "^7.0.5",
+    "typescript": "^7.0.2"
+  }
+}
